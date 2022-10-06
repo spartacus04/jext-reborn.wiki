@@ -2,8 +2,8 @@
 
 All of the parameters specified in the [square brackets] are required while the ones in the <hook brackets> are optional
 
-| Command                                         | Permission Required | Description                                                             |
-|-------------------------------------------------|---------------------|-------------------------------------------------------------------------|
+|                     Command                     | Permission Required |                               Description                               |
+|:-----------------------------------------------:|---------------------|:-----------------------------------------------------------------------:|
 | `/disc [disc namespace]`                        | `jext.disc`         | Gives yourself the specified custom music disc.                         |
 | `/discgive [selector] [disc namespace]`         | `jext.disc.give`    | Give the specified custom music disc to player(s).                      |
 | `/playmusic [selector] [name] <pitch> <volume>` | `jext.playmusic`    | Plays specified custom music to selected player(s).                     |

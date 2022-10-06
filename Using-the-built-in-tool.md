@@ -1,14 +1,14 @@
-# Using the built-in tool
+## Using the built-in tool
 
 To create your custom resource pack open the [tool](https://spartacus04.github.io/jext-reborn/).
 
-## Customizing the resource pack
+### Customizing the resource pack
 
 To set the file name just edit the field that says "your_pack_name".
 
 To set a custom icon to the pack just click on the icon near the pack and upload a new icon.
 
-## Adding a disc
+### Adding a disc
 
 Click on the "+" button and upload a track in a .ogg format (support for .mp3 and .wav is later to come).
 
@@ -22,7 +22,7 @@ To set a custom lore click on the lore field.
 
 To scrap the disc click on the trash icon.
 
-## Generating the resources
+### Generating the resources
 
 Click on the `Generate` button and the website should download a .zip file.
 

@@ -1,5 +1,3 @@
-# Commands & Permissions
-
 All of the parameters specified in the [square brackets] are required while the ones in the <hook brackets> are optional
 
 | Command                                         | Permission Required | Description                                                             |

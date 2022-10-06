@@ -1,4 +1,4 @@
-# Adding custom discs
+## Adding custom discs
 
 If you don't want to use the website to generate the resource pack, you can create the resourcepack and discs.json yourself.
 
@@ -52,7 +52,7 @@ Resource pack
         └───sounds.json
 ```
 
-## Adding custom music
+### Adding custom music
 
 To add the sounds create a new directory `sounds` in the `assets/minecraft` and a `records` directory inside the sounds one.
 
@@ -73,7 +73,7 @@ Resource pack
                 └───musicdiscname2.ogg
 ```
 
-## Creating custom model data
+### Creating custom model data
 To add custom textures create the new directories `models/item` inside the directories `assets/minecraft`.
 
 Inside create a file `music_disc_11.json` (this won't override the disc 11) and write in the file the following:
@@ -103,7 +103,7 @@ Inside create a file `music_disc_11.json` (this won't override the disc 11) and 
 
 Keep in mind each's music disc custom model data value and model value.
 
-## Adding custom textures (optional)
+### Adding custom textures (optional)
 
 In the same directory, for each disc create a file called `"model".json` where "model" is the model value of the disc.
 
@@ -145,23 +145,23 @@ Resource pack
                 └───music_disc_musicdiscname2.png
 ```
 
-## Creating the resource pack
+### Creating the resource pack
 
 Now zip the contents of the resource pack.
 
-### Windows
+#### Windows
 
 Select the `pack.mcmeta` file and the `assets` directory and select "send to > compressed directory".
 
-### MacOS
+#### MacOS
 
 Select the `pack.mcmeta` file and the `assets` directory and select "compress this files"
 
-### Linux
+#### Linux
 
 If you use Linux you probably already know how to zip files.
 
-## Creating `discs.json`
+### Creating `discs.json`
 
 `discs.json` is a file used by the plugin to recognize and add custom discs.
 

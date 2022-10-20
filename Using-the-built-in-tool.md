@@ -10,7 +10,7 @@ To set a custom icon to the pack just click on the icon near the pack and upload
 
 ### Adding a disc
 
-Click on the "+" button and upload a track in a .ogg format (support for .mp3 and .wav is later to come).
+Click on the "+" button and upload a track.
 
 To add a custom icon click on the disc icon and upload your custom disc.
 

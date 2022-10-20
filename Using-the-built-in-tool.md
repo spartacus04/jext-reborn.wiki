@@ -20,6 +20,10 @@ To set a custom author click on the field under the track name one.
 
 To set a custom lore click on the lore field.
 
+To toggle creeper drops click on the creeper icon.
+
+To add structures in which the disc can be found click on the chest icon.
+
 To scrap the disc click on the trash icon.
 
 ### Generating the resources

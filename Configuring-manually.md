@@ -177,10 +177,15 @@ The file should contain the following
             "disc-namespace": "music_disc.musicdiscname",
             // model data of the disc
             "model-data": 1,
+            // true if allows creeper drops, false otherwise
             "creeper-drop": true,
             "lores": [
                 "lore added by disc",
                 "each entry is a new line"
+            ],
+            // loottables in which the disc can be found
+            "loot-tables": [
+                "chests/ancient_city"
             ]
         },
         {
@@ -189,6 +194,7 @@ The file should contain the following
             "disc-namespace": "music_disc.musicdiscname2",
             "model-data": 2,
             "creeper-drop": true,
-            "lores": []
+            "lores": [],
+            "loot-tables": []
         }
     ]

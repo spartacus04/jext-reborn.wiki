@@ -10,7 +10,7 @@ the file should contain the following:
     {
         "pack": {
 
-            "pack_format": 8,
+            "pack_format": 12,
 
             "description": "Your description"
 
@@ -173,6 +173,8 @@ The file should contain the following
         {
             "title": "Disc name",
             "author": "disc author",
+            // duration of the disc file in seconds
+            "duration": 100,
             // disc name in sounds.json, example: 
             "disc-namespace": "music_disc.musicdiscname",
             // model data of the disc
@@ -186,15 +188,21 @@ The file should contain the following
             // loottables in which the disc can be found
             "loot-tables": [
                 "chests/ancient_city"
-            ]
+            ],
+            // loottables in which the disc fragments can be found
+            "fragment-loot-tables": [
+                "chests/ancient_city"
+            ],
         },
         {
             "title": "disc 2",
             "author": "author of disc 2",
+            "duration": 50,
             "disc-namespace": "music_disc.musicdiscname2",
             "model-data": 2,
             "creeper-drop": true,
             "lores": [],
             "loot-tables": []
+            "fragment-loot-tables": []
         }
     ]

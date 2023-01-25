@@ -108,7 +108,7 @@ Keep in mind each's music disc custom model data value and model value.
 In the same directory, for each disc create a file called `"model".json` where "model" is the model value of the disc.
 
 Each file should contain this:
-
+``
     {
         "parent": "item/generated",
         "textures": {
@@ -145,6 +145,83 @@ Resource pack
                 └───music_disc_musicdiscname2.png
 ```
 
+## Adding custom disc fragments
+
+### Creating custom model data
+To add custom textures create the new directories `models/item` inside the directories `assets/minecraft`.
+
+Inside create a file `disc_fragment_5.json`  and write in the file the following:
+
+(if you don't want to add custom textures just skip the model entry in each disc)
+
+    {
+        "parent": "item/generated",
+        "textures": {
+            "layer0": "item/disc_fragment_5"
+        },
+        "overrides": [
+            {
+                "predicate": {
+                    "custom_model_data": 1
+                },
+                "model": "item/fragment_namespace"
+            },
+            {
+                "predicate": {
+                    "custom_model_data": 2
+                },
+                "model": "item/fragment_namespace2"
+            }
+        ]
+    }
+
+Every fragment custom model data should be the same for the corresponding disc in `music_disc_11.json` 
+
+### Adding custom textures (optional)
+
+In the same directory, for each disc create a file called `"model".json` where "model" is the model value of the fragment.
+
+Each file should contain this:
+``
+    {
+        "parent": "item/generated",
+        "textures": {
+            "layer0": "{model}"
+        }
+    }
+
+where `{model}` is the model value of the disc.
+
+Now create the directories `textures/item` inside the `assets/minecraft` directories and add the discs textures. Each texture should have the model value as a name and png as the format.
+
+Your resource pack structure should look like this now:
+```
+Resource pack
+└───pack.mcmeta
+└───assets
+    └───minecraft
+        └───sounds.json
+        |
+        └───models
+        |   └───item
+        |       └───music_disc_11.json
+        |       └───disc_fragment_5.json
+        |       └───music_disc_musicdiscname.json
+        |       └───music_disc_musicdiscname2.json
+        |       └───fragment_namespace.json
+        |       └───fragment_namespace2.json
+        │
+        └───sounds
+        |   └───records
+        |       └───musicdiscname.ogg
+        |       └───musicdiscname2.ogg
+        └───textures
+            └───item
+                └───music_disc_musicdiscname.png
+                └───music_disc_musicdiscname2.png
+		└───fragment_namespace.json
+		└───fragment_namespace2.json
+```
 ### Creating the resource pack
 
 Now zip the contents of the resource pack.

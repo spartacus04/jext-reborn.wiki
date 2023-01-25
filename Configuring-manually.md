@@ -192,7 +192,7 @@ The file should contain the following
             // loottables in which the disc fragments can be found
             "fragment-loot-tables": [
                 "chests/ancient_city"
-            ],
+            ]
         },
         {
             "title": "disc 2",
@@ -202,7 +202,7 @@ The file should contain the following
             "model-data": 2,
             "creeper-drop": true,
             "lores": [],
-            "loot-tables": []
+            "loot-tables": [],
             "fragment-loot-tables": []
         }
     ]

@@ -10,4 +10,5 @@ All of the parameters specified in the [square brackets] are required while the 
 | `/stopmusic [selector] <name>`                  | `jext.stopmusic`     | Stop specified custom music or all custom music for selected player(s). |
 | `/playat [X] [Y] [Z] <pitch> <volume>`          | `jext.playat`        | Play specified custom music in a specified location.                    |
 | `/jext`                                         | `jext.reload`        | Reloads the plugin                                                      |
-| `/jukeboxgui`                                   | `jext.jukeboxgui`    | Opens a player specific jukebox gui                                     |
+| `/legacyjukeboxgui`                             | `jext.jukeboxgui`    | Opens the player specific legacy jukebox gui (scheduled to be removed)  |
+| `/jukeboxgui`                                   | `jext.jukeboxgui`    | Opens the player specific jukebox gui                                   |

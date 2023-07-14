@@ -10,7 +10,7 @@ the file should contain the following:
     {
         "pack": {
 
-            "pack_format": 12,
+            "pack_format": 15,
 
             "description": "Your description"
 

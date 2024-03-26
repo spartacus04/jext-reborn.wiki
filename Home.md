@@ -1,2 +1,1 @@
-Welcome to the jext-reborn wiki!
-Use the sidebar to navigate through the topics you need
+You can find all resources you need at https://spartacus04.github.io/jext-reborn/documentation/

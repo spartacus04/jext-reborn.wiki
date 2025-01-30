@@ -1,1 +1,1 @@
-You can find all resources you need at https://spartacus04.github.io/jext-reborn/documentation/
+You can find all resources you need at https://spartacus04.github.io/jext-reborn/docs/
